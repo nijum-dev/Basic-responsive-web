@@ -1,0 +1,7 @@
+.container>*{
+
+            border: 3px solid crimson;
+            background-color: lightyellow;
+            padding: 30px;
+
+        }
